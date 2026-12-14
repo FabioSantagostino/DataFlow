@@ -1,0 +1,7 @@
+﻿Order ID,Product,Region,Quantity,Revenue,Status
+0001, Monitor ,North,2,398,Paid
+0002,Keyboard,West,3,147,Paid
+0002,Keyboard,West,3,147,Paid
+,,,,,
+0003,Mouse,East,5,125,
+0004,Dock,South,1,89,Pending
